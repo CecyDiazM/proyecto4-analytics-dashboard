@@ -1,0 +1,6 @@
+streamlit
+polars
+duckdb
+plotly
+azure-storage-blob
+python-dotenv
